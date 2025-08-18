@@ -1,0 +1,230 @@
+nohup: ignoring input
+/afs/hep.wisc.edu/home/mithakor/.local/lib/python3.9/site-packages/numpy/core/getlimits.py:500: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
+  setattr(self, word, getattr(machar, word).flat[0])
+/afs/hep.wisc.edu/home/mithakor/.local/lib/python3.9/site-packages/numpy/core/getlimits.py:89: UserWarning: The value of the smallest subnormal for <class 'numpy.float64'> type is zero.
+  return self._float_to_str(self.smallest_subnormal)
+
+DEBUGGING: Checking leptonic and hadronic tau decays...
+
+ Counting GEN-level taus:
+Total taus (isLastCopy): 278509
+Leptonic tau decays:     70800
+ - tau decays into muon:    35005
+ - tau decays into electron: 35795
+Hadronic tau decays:     207709
+Ambiguous tau decays (Neither Leptonic or Hadronic):    0
+Total number of Higgs bosons in the sample: 200,000
+
+Events with Hbb̄: 100000
+Events with Htautau: 100000
+OS Tau-Tau pairs from Higgs: 100,000
+OS b-b pairs from Higgs: 100,000
+
+
+#### All about Fully Leptonic Channel ####
+GEN-level taus in Fully Leptonic events NOT from Higgs: 0
+
+Fully - Leptonic events: 7,888
+Total GEN-level taus: 15,776.0
+Total GEN-level taus from Higgs in Fully - Leptonic events: 15,776
+
+Fully - Leptonic events with Hbb: 7888
+Fully - Leptonic events with Htautau: 7888
+
+
+Tau-Tau        : 63,142 events
+Tau-Muon       : 14,240 events
+Tau-Electron   : 14,730 events
+Fully-Leptonic : 7,888 events
+Filtering events for channel: Tau-Tau (ID 0)
+Total events: 63,142
+Trigger HLT_DoubleMediumDeepTauPFTauHPS35_L2NN_eta2p1: passed = 23673, efficiency = (3.75 ± 0.019)×10^-1
+Trigger HLT_DoubleMediumDeepTauPFTauHPS30_L2NN_eta2p1_PFJet60: passed = 25095, efficiency = (3.97 ± 0.019)×10^-1
+Trigger HLT_DoubleMediumDeepTauPFTauHPS30_L2NN_eta2p1_PFJet75: passed = 24944, efficiency = (3.95 ± 0.019)×10^-1
+Trigger HLT_DoublePNetTauhPFJet30_Medium_L2NN_eta2p3: passed = 23597, efficiency = (3.74 ± 0.019)×10^-1
+Trigger HLT_DoublePNetTauhPFJet30_Tight_L2NN_eta2p3: passed = 23309, efficiency = (3.69 ± 0.019)×10^-1
+Trigger HLT_DoublePNetTauhPFJet26_L2NN_eta2p3_PFJet60: passed = 24914, efficiency = (3.95 ± 0.019)×10^-1
+Trigger HLT_DoublePNetTauhPFJet26_L2NN_eta2p3_PFJet75: passed = 24844, efficiency = (3.93 ± 0.019)×10^-1
+Trigger HLT_AK8PFJet230_SoftDropMass40_PNetTauTau0p03: passed = 24011, efficiency = (3.8 ± 0.019)×10^-1
+Trigger HLT_AK8PFJet230_SoftDropMass40_PNetTauTau0p05: passed = 23835, efficiency = (3.77 ± 0.019)×10^-1
+Trigger HLT_AK8PFJet250_SoftDropMass40_PNetTauTau0p03: passed = 22163, efficiency = (3.51 ± 0.019)×10^-1
+Trigger HLT_AK8PFJet250_SoftDropMass40_PNetTauTau0p05: passed = 21997, efficiency = (3.48 ± 0.019)×10^-1
+Trigger HLT_AK8PFJet275_SoftDropMass40_PNetTauTau0p03: passed = 19757, efficiency = (3.13 ± 0.018)×10^-1
+Trigger HLT_AK8PFJet275_SoftDropMass40_PNetTauTau0p05: passed = 19606, efficiency = (3.11 ± 0.018)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Medium_L2NN_eta2p3_CrossL1: passed = 3781, efficiency = (5.99 ± 0.094)×10^-2
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Tight_L2NN_eta2p3_CrossL1: passed = 3753, efficiency = (5.94 ± 0.094)×10^-2
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet26_L2NN_eta2p3_CrossL1: passed = 4039, efficiency = (6.4 ± 0.097)×10^-2
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet26_L2NN_eta2p3_CrossL1_PFJet60: passed = 4025, efficiency = (6.37 ± 0.097)×10^-2
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet26_L2NN_eta2p3_CrossL1_PFJet75: passed = 4009, efficiency = (6.35 ± 0.097)×10^-2
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Tight_eta2p3_CrossL1_ETau_Monitoring: passed = 34, efficiency = (5.38 ± 0.92)×10^-4
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Medium_eta2p3_CrossL1_ETau_Monitoring: passed = 40, efficiency = (6.33 ± 1)×10^-4
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Loose_eta2p3_CrossL1_ETau_Monitoring: passed = 41, efficiency = (6.49 ± 1)×10^-4
+Trigger HLT_IsoMu20_eta2p1_PNetTauhPFJet27_Tight_eta2p3_CrossL1: passed = 4484, efficiency = (7.1 ± 0.1)×10^-2
+Trigger HLT_IsoMu20_eta2p1_PNetTauhPFJet27_Medium_eta2p3_CrossL1: passed = 4537, efficiency = (7.19 ± 0.1)×10^-2
+Trigger HLT_IsoMu20_eta2p1_PNetTauhPFJet27_Loose_eta2p3_CrossL1: passed = 4569, efficiency = (7.24 ± 0.1)×10^-2
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet20_eta2p2_SingleL1: passed = 4845, efficiency = (7.67 ± 0.11)×10^-2
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet45_L2NN_eta2p3_CrossL1: passed = 3680, efficiency = (5.83 ± 0.093)×10^-2
+Trigger HLT_IsoMu24_eta2p1_PFHT250_QuadPFJet25_PNet1Tauh0p50: passed = 5951, efficiency = (9.42 ± 0.12)×10^-2
+Trigger HLT_IsoMu24_eta2p1_SinglePFJet25_PNet1Tauh0p50: passed = 6557, efficiency = (1.04 ± 0.012)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet130_Loose_L2NN_eta2p3_CrossL1: passed = 1672, efficiency = (2.65 ± 0.064)×10^-2
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet130_Medium_L2NN_eta2p3_CrossL1: passed = 1558, efficiency = (2.47 ± 0.062)×10^-2
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet130_Tight_L2NN_eta2p3_CrossL1: passed = 1389, efficiency = (2.2 ± 0.058)×10^-2
+Trigger HLT_Ele24_eta2p1_WPTight_Gsf_LooseDeepTauPFTauHPS30_eta2p1_CrossL1: passed = 3058, efficiency = (4.84 ± 0.085)×10^-2
+Trigger HLT_Ele24_eta2p1_WPTight_Gsf_PNetTauhPFJet30_Tight_eta2p3_CrossL1: passed = 2952, efficiency = (4.68 ± 0.084)×10^-2
+Trigger HLT_Ele24_eta2p1_WPTight_Gsf_PNetTauhPFJet30_Medium_eta2p3_CrossL1: passed = 3164, efficiency = (5.01 ± 0.087)×10^-2
+Trigger HLT_Ele24_eta2p1_WPTight_Gsf_PNetTauhPFJet30_Loose_eta2p3_CrossL1: passed = 3269, efficiency = (5.18 ± 0.088)×10^-2
+Trigger HLT_PFMETNoMu120_PFMHTNoMu120_IDTight: passed = 24779, efficiency = (3.92 ± 0.019)×10^-1
+Trigger HLT_PFMETNoMu120_PFMHTNoMu120_IDTight_PFHT60: passed = 24763, efficiency = (3.92 ± 0.019)×10^-1
+Trigger HLT_PFMETNoMu130_PFMHTNoMu130_IDTight: passed = 22921, efficiency = (3.63 ± 0.019)×10^-1
+Trigger HLT_PFMETNoMu140_PFMHTNoMu140_IDTight: passed = 21149, efficiency = (3.35 ± 0.019)×10^-1
+Trigger HLT_PFMETNoMu120_PFMHTNoMu120_IDTight_FilterHF: passed = 24770, efficiency = (3.92 ± 0.019)×10^-1
+Trigger HLT_PFMETNoMu130_PFMHTNoMu130_IDTight_FilterHF: passed = 22915, efficiency = (3.63 ± 0.019)×10^-1
+Trigger HLT_PFMETNoMu140_PFMHTNoMu140_IDTight_FilterHF: passed = 21143, efficiency = (3.35 ± 0.019)×10^-1
+Trigger HLT_Ele50_CaloIdVT_GsfTrkIdT_AK8PFJet220_SoftDropMass40_PNetBB0p06: passed = 5240, efficiency = (8.3 ± 0.11)×10^-2
+Trigger HLT_Ele50_CaloIdVT_GsfTrkIdT_AK8PFJet230_SoftDropMass40_PNetBB0p06: passed = 5221, efficiency = (8.27 ± 0.11)×10^-2
+Trigger HLT_Ele50_CaloIdVT_GsfTrkIdT_AK8PFJet230_SoftDropMass40_PNetBB0p10: passed = 4931, efficiency = (7.81 ± 0.11)×10^-2
+Trigger HLT_IsoMu50_AK8PFJet220_SoftDropMass40_PNetBB0p06: passed = 3130, efficiency = (4.96 ± 0.086)×10^-2
+Trigger HLT_IsoMu50_AK8PFJet230_SoftDropMass40_PNetBB0p06: passed = 3111, efficiency = (4.93 ± 0.086)×10^-2
+Trigger HLT_IsoMu50_AK8PFJet230_SoftDropMass40_PNetBB0p10: passed = 2927, efficiency = (4.64 ± 0.084)×10^-2
+Trigger HLT_AK8PFJet220_SoftDropMass40_PNetBB0p06_DoubleAK4PFJet60_30_PNet2BTagMean0p50: passed = 32679, efficiency = (5.18 ± 0.02)×10^-1
+Trigger HLT_AK8PFJet220_SoftDropMass40_PNetBB0p06_DoubleAK4PFJet60_30_PNet2BTagMean0p53: passed = 30513, efficiency = (4.83 ± 0.02)×10^-1
+Trigger HLT_AK8PFJet220_SoftDropMass40_PNetBB0p06_DoubleAK4PFJet60_30_PNet2BTagMean0p55: passed = 29111, efficiency = (4.61 ± 0.02)×10^-1
+Trigger HLT_AK8PFJet220_SoftDropMass40_PNetBB0p06_DoubleAK4PFJet60_30_PNet2BTagMean0p60: passed = 25777, efficiency = (4.08 ± 0.02)×10^-1
+Trigger HLT_AK8PFJet230_SoftDropMass40_PNetBB0p06: passed = 38733, efficiency = (6.13 ± 0.019)×10^-1
+Trigger HLT_AK8PFJet230_SoftDropMass40_PNetBB0p10: passed = 36857, efficiency = (5.84 ± 0.02)×10^-1
+Trigger HLT_AK8PFJet250_SoftDropMass40_PNetBB0p06: passed = 38184, efficiency = (6.05 ± 0.019)×10^-1
+Trigger HLT_AK8PFJet250_SoftDropMass40_PNetBB0p10: passed = 36394, efficiency = (5.76 ± 0.02)×10^-1
+Trigger HLT_AK8PFJet275_SoftDropMass40_PNetBB0p06: passed = 37246, efficiency = (5.9 ± 0.02)×10^-1
+Trigger HLT_AK8PFJet275_SoftDropMass40_PNetBB0p10: passed = 35557, efficiency = (5.63 ± 0.02)×10^-1
+Trigger HLT_PFHT250_QuadPFJet25_PNet1BTag0p20_PNet1Tauh0p50: passed = 50078, efficiency = (7.93 ± 0.016)×10^-1
+Trigger HLT_PFHT250_QuadPFJet30_PNet1BTag0p20_PNet1Tauh0p50: passed = 47534, efficiency = (7.53 ± 0.017)×10^-1
+Trigger HLT_PFHT280_QuadPFJet30_PNet1BTag0p20_PNet1Tauh0p50: passed = 47451, efficiency = (7.51 ± 0.017)×10^-1
+Filtering events for channel: Tau-Muon (ID 1)
+Total events: 14,240
+Trigger HLT_DoubleMediumDeepTauPFTauHPS35_L2NN_eta2p1: passed = 1205, efficiency = (8.46 ± 0.23)×10^-2
+Trigger HLT_DoubleMediumDeepTauPFTauHPS30_L2NN_eta2p1_PFJet60: passed = 1098, efficiency = (7.71 ± 0.22)×10^-2
+Trigger HLT_DoubleMediumDeepTauPFTauHPS30_L2NN_eta2p1_PFJet75: passed = 1043, efficiency = (7.32 ± 0.22)×10^-2
+Trigger HLT_DoublePNetTauhPFJet30_Medium_L2NN_eta2p3: passed = 927, efficiency = (6.51 ± 0.21)×10^-2
+Trigger HLT_DoublePNetTauhPFJet30_Tight_L2NN_eta2p3: passed = 915, efficiency = (6.43 ± 0.21)×10^-2
+Trigger HLT_DoublePNetTauhPFJet26_L2NN_eta2p3_PFJet60: passed = 871, efficiency = (6.12 ± 0.2)×10^-2
+Trigger HLT_DoublePNetTauhPFJet26_L2NN_eta2p3_PFJet75: passed = 847, efficiency = (5.95 ± 0.2)×10^-2
+Trigger HLT_AK8PFJet230_SoftDropMass40_PNetTauTau0p03: passed = 3942, efficiency = (2.77 ± 0.037)×10^-1
+Trigger HLT_AK8PFJet230_SoftDropMass40_PNetTauTau0p05: passed = 3900, efficiency = (2.74 ± 0.037)×10^-1
+Trigger HLT_AK8PFJet250_SoftDropMass40_PNetTauTau0p03: passed = 3459, efficiency = (2.43 ± 0.036)×10^-1
+Trigger HLT_AK8PFJet250_SoftDropMass40_PNetTauTau0p05: passed = 3422, efficiency = (2.4 ± 0.036)×10^-1
+Trigger HLT_AK8PFJet275_SoftDropMass40_PNetTauTau0p03: passed = 2882, efficiency = (2.02 ± 0.034)×10^-1
+Trigger HLT_AK8PFJet275_SoftDropMass40_PNetTauTau0p05: passed = 2849, efficiency = (2 ± 0.034)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Medium_L2NN_eta2p3_CrossL1: passed = 5646, efficiency = (3.96 ± 0.041)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Tight_L2NN_eta2p3_CrossL1: passed = 5624, efficiency = (3.95 ± 0.041)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet26_L2NN_eta2p3_CrossL1: passed = 5976, efficiency = (4.2 ± 0.041)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet26_L2NN_eta2p3_CrossL1_PFJet60: passed = 5963, efficiency = (4.19 ± 0.041)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet26_L2NN_eta2p3_CrossL1_PFJet75: passed = 5947, efficiency = (4.18 ± 0.041)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Tight_eta2p3_CrossL1_ETau_Monitoring: passed = 58, efficiency = (4.07 ± 0.53)×10^-3
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Medium_eta2p3_CrossL1_ETau_Monitoring: passed = 60, efficiency = (4.21 ± 0.54)×10^-3
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Loose_eta2p3_CrossL1_ETau_Monitoring: passed = 61, efficiency = (4.28 ± 0.55)×10^-3
+Trigger HLT_IsoMu20_eta2p1_PNetTauhPFJet27_Tight_eta2p3_CrossL1: passed = 6584, efficiency = (4.62 ± 0.042)×10^-1
+Trigger HLT_IsoMu20_eta2p1_PNetTauhPFJet27_Medium_eta2p3_CrossL1: passed = 6649, efficiency = (4.67 ± 0.042)×10^-1
+Trigger HLT_IsoMu20_eta2p1_PNetTauhPFJet27_Loose_eta2p3_CrossL1: passed = 6673, efficiency = (4.69 ± 0.042)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet20_eta2p2_SingleL1: passed = 6602, efficiency = (4.64 ± 0.042)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet45_L2NN_eta2p3_CrossL1: passed = 5454, efficiency = (3.83 ± 0.041)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PFHT250_QuadPFJet25_PNet1Tauh0p50: passed = 7533, efficiency = (5.29 ± 0.042)×10^-1
+Trigger HLT_IsoMu24_eta2p1_SinglePFJet25_PNet1Tauh0p50: passed = 8289, efficiency = (5.82 ± 0.041)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet130_Loose_L2NN_eta2p3_CrossL1: passed = 2579, efficiency = (1.81 ± 0.032)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet130_Medium_L2NN_eta2p3_CrossL1: passed = 2398, efficiency = (1.68 ± 0.031)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet130_Tight_L2NN_eta2p3_CrossL1: passed = 2097, efficiency = (1.47 ± 0.03)×10^-1
+Trigger HLT_Ele24_eta2p1_WPTight_Gsf_LooseDeepTauPFTauHPS30_eta2p1_CrossL1: passed = 13, efficiency = (9.13 ± 2.5)×10^-4
+Trigger HLT_Ele24_eta2p1_WPTight_Gsf_PNetTauhPFJet30_Tight_eta2p3_CrossL1: passed = 15, efficiency = (1.05 ± 0.27)×10^-3
+Trigger HLT_Ele24_eta2p1_WPTight_Gsf_PNetTauhPFJet30_Medium_eta2p3_CrossL1: passed = 16, efficiency = (1.12 ± 0.28)×10^-3
+Trigger HLT_Ele24_eta2p1_WPTight_Gsf_PNetTauhPFJet30_Loose_eta2p3_CrossL1: passed = 16, efficiency = (1.12 ± 0.28)×10^-3
+Trigger HLT_PFMETNoMu120_PFMHTNoMu120_IDTight: passed = 9879, efficiency = (6.94 ± 0.039)×10^-1
+Trigger HLT_PFMETNoMu120_PFMHTNoMu120_IDTight_PFHT60: passed = 9864, efficiency = (6.93 ± 0.039)×10^-1
+Trigger HLT_PFMETNoMu130_PFMHTNoMu130_IDTight: passed = 9504, efficiency = (6.67 ± 0.039)×10^-1
+Trigger HLT_PFMETNoMu140_PFMHTNoMu140_IDTight: passed = 9129, efficiency = (6.41 ± 0.04)×10^-1
+Trigger HLT_PFMETNoMu120_PFMHTNoMu120_IDTight_FilterHF: passed = 9878, efficiency = (6.94 ± 0.039)×10^-1
+Trigger HLT_PFMETNoMu130_PFMHTNoMu130_IDTight_FilterHF: passed = 9503, efficiency = (6.67 ± 0.039)×10^-1
+Trigger HLT_PFMETNoMu140_PFMHTNoMu140_IDTight_FilterHF: passed = 9128, efficiency = (6.41 ± 0.04)×10^-1
+Trigger HLT_Ele50_CaloIdVT_GsfTrkIdT_AK8PFJet220_SoftDropMass40_PNetBB0p06: passed = 350, efficiency = (2.46 ± 0.13)×10^-2
+Trigger HLT_Ele50_CaloIdVT_GsfTrkIdT_AK8PFJet230_SoftDropMass40_PNetBB0p06: passed = 349, efficiency = (2.45 ± 0.13)×10^-2
+Trigger HLT_Ele50_CaloIdVT_GsfTrkIdT_AK8PFJet230_SoftDropMass40_PNetBB0p10: passed = 326, efficiency = (2.29 ± 0.13)×10^-2
+Trigger HLT_IsoMu50_AK8PFJet220_SoftDropMass40_PNetBB0p06: passed = 3916, efficiency = (2.75 ± 0.037)×10^-1
+Trigger HLT_IsoMu50_AK8PFJet230_SoftDropMass40_PNetBB0p06: passed = 3894, efficiency = (2.73 ± 0.037)×10^-1
+Trigger HLT_IsoMu50_AK8PFJet230_SoftDropMass40_PNetBB0p10: passed = 3664, efficiency = (2.57 ± 0.037)×10^-1
+Trigger HLT_AK8PFJet220_SoftDropMass40_PNetBB0p06_DoubleAK4PFJet60_30_PNet2BTagMean0p50: passed = 6899, efficiency = (4.84 ± 0.042)×10^-1
+Trigger HLT_AK8PFJet220_SoftDropMass40_PNetBB0p06_DoubleAK4PFJet60_30_PNet2BTagMean0p53: passed = 6401, efficiency = (4.5 ± 0.042)×10^-1
+Trigger HLT_AK8PFJet220_SoftDropMass40_PNetBB0p06_DoubleAK4PFJet60_30_PNet2BTagMean0p55: passed = 6119, efficiency = (4.3 ± 0.041)×10^-1
+Trigger HLT_AK8PFJet220_SoftDropMass40_PNetBB0p06_DoubleAK4PFJet60_30_PNet2BTagMean0p60: passed = 5453, efficiency = (3.83 ± 0.041)×10^-1
+Trigger HLT_AK8PFJet230_SoftDropMass40_PNetBB0p06: passed = 8085, efficiency = (5.68 ± 0.042)×10^-1
+Trigger HLT_AK8PFJet230_SoftDropMass40_PNetBB0p10: passed = 7644, efficiency = (5.37 ± 0.042)×10^-1
+Trigger HLT_AK8PFJet250_SoftDropMass40_PNetBB0p06: passed = 7979, efficiency = (5.6 ± 0.042)×10^-1
+Trigger HLT_AK8PFJet250_SoftDropMass40_PNetBB0p10: passed = 7553, efficiency = (5.3 ± 0.042)×10^-1
+Trigger HLT_AK8PFJet275_SoftDropMass40_PNetBB0p06: passed = 7772, efficiency = (5.46 ± 0.042)×10^-1
+Trigger HLT_AK8PFJet275_SoftDropMass40_PNetBB0p10: passed = 7383, efficiency = (5.18 ± 0.042)×10^-1
+Trigger HLT_PFHT250_QuadPFJet25_PNet1BTag0p20_PNet1Tauh0p50: passed = 10799, efficiency = (7.58 ± 0.036)×10^-1
+Trigger HLT_PFHT250_QuadPFJet30_PNet1BTag0p20_PNet1Tauh0p50: passed = 10113, efficiency = (7.1 ± 0.038)×10^-1
+Trigger HLT_PFHT280_QuadPFJet30_PNet1BTag0p20_PNet1Tauh0p50: passed = 10101, efficiency = (7.09 ± 0.038)×10^-1
+Filtering events for channel: Tau-Electron (ID 2)
+Total events: 14,730
+Trigger HLT_DoubleMediumDeepTauPFTauHPS35_L2NN_eta2p1: passed = 5526, efficiency = (3.75 ± 0.04)×10^-1
+Trigger HLT_DoubleMediumDeepTauPFTauHPS30_L2NN_eta2p1_PFJet60: passed = 5946, efficiency = (4.04 ± 0.04)×10^-1
+Trigger HLT_DoubleMediumDeepTauPFTauHPS30_L2NN_eta2p1_PFJet75: passed = 5917, efficiency = (4.02 ± 0.04)×10^-1
+Trigger HLT_DoublePNetTauhPFJet30_Medium_L2NN_eta2p3: passed = 5506, efficiency = (3.74 ± 0.04)×10^-1
+Trigger HLT_DoublePNetTauhPFJet30_Tight_L2NN_eta2p3: passed = 5391, efficiency = (3.66 ± 0.04)×10^-1
+Trigger HLT_DoublePNetTauhPFJet26_L2NN_eta2p3_PFJet60: passed = 5774, efficiency = (3.92 ± 0.04)×10^-1
+Trigger HLT_DoublePNetTauhPFJet26_L2NN_eta2p3_PFJet75: passed = 5759, efficiency = (3.91 ± 0.04)×10^-1
+Trigger HLT_AK8PFJet230_SoftDropMass40_PNetTauTau0p03: passed = 4557, efficiency = (3.09 ± 0.038)×10^-1
+Trigger HLT_AK8PFJet230_SoftDropMass40_PNetTauTau0p05: passed = 4518, efficiency = (3.07 ± 0.038)×10^-1
+Trigger HLT_AK8PFJet250_SoftDropMass40_PNetTauTau0p03: passed = 4090, efficiency = (2.78 ± 0.037)×10^-1
+Trigger HLT_AK8PFJet250_SoftDropMass40_PNetTauTau0p05: passed = 4055, efficiency = (2.75 ± 0.037)×10^-1
+Trigger HLT_AK8PFJet275_SoftDropMass40_PNetTauTau0p03: passed = 3499, efficiency = (2.38 ± 0.035)×10^-1
+Trigger HLT_AK8PFJet275_SoftDropMass40_PNetTauTau0p05: passed = 3464, efficiency = (2.35 ± 0.035)×10^-1
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Medium_L2NN_eta2p3_CrossL1: passed = 41, efficiency = (2.78 ± 0.43)×10^-3
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Tight_L2NN_eta2p3_CrossL1: passed = 41, efficiency = (2.78 ± 0.43)×10^-3
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet26_L2NN_eta2p3_CrossL1: passed = 42, efficiency = (2.85 ± 0.44)×10^-3
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet26_L2NN_eta2p3_CrossL1_PFJet60: passed = 42, efficiency = (2.85 ± 0.44)×10^-3
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet26_L2NN_eta2p3_CrossL1_PFJet75: passed = 41, efficiency = (2.78 ± 0.43)×10^-3
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Tight_eta2p3_CrossL1_ETau_Monitoring: passed = 1, efficiency = (6.79 ± 6.8)×10^-5
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Medium_eta2p3_CrossL1_ETau_Monitoring: passed = 1, efficiency = (6.79 ± 6.8)×10^-5
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet30_Loose_eta2p3_CrossL1_ETau_Monitoring: passed = 1, efficiency = (6.79 ± 6.8)×10^-5
+Trigger HLT_IsoMu20_eta2p1_PNetTauhPFJet27_Tight_eta2p3_CrossL1: passed = 43, efficiency = (2.92 ± 0.44)×10^-3
+Trigger HLT_IsoMu20_eta2p1_PNetTauhPFJet27_Medium_eta2p3_CrossL1: passed = 43, efficiency = (2.92 ± 0.44)×10^-3
+Trigger HLT_IsoMu20_eta2p1_PNetTauhPFJet27_Loose_eta2p3_CrossL1: passed = 43, efficiency = (2.92 ± 0.44)×10^-3
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet20_eta2p2_SingleL1: passed = 44, efficiency = (2.99 ± 0.45)×10^-3
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet45_L2NN_eta2p3_CrossL1: passed = 40, efficiency = (2.72 ± 0.43)×10^-3
+Trigger HLT_IsoMu24_eta2p1_PFHT250_QuadPFJet25_PNet1Tauh0p50: passed = 49, efficiency = (3.33 ± 0.47)×10^-3
+Trigger HLT_IsoMu24_eta2p1_SinglePFJet25_PNet1Tauh0p50: passed = 52, efficiency = (3.53 ± 0.49)×10^-3
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet130_Loose_L2NN_eta2p3_CrossL1: passed = 22, efficiency = (1.49 ± 0.32)×10^-3
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet130_Medium_L2NN_eta2p3_CrossL1: passed = 21, efficiency = (1.43 ± 0.31)×10^-3
+Trigger HLT_IsoMu24_eta2p1_PNetTauhPFJet130_Tight_L2NN_eta2p3_CrossL1: passed = 16, efficiency = (1.09 ± 0.27)×10^-3
+Trigger HLT_Ele24_eta2p1_WPTight_Gsf_LooseDeepTauPFTauHPS30_eta2p1_CrossL1: passed = 4557, efficiency = (3.09 ± 0.038)×10^-1
+Trigger HLT_Ele24_eta2p1_WPTight_Gsf_PNetTauhPFJet30_Tight_eta2p3_CrossL1: passed = 4528, efficiency = (3.07 ± 0.038)×10^-1
+Trigger HLT_Ele24_eta2p1_WPTight_Gsf_PNetTauhPFJet30_Medium_eta2p3_CrossL1: passed = 4822, efficiency = (3.27 ± 0.039)×10^-1
+Trigger HLT_Ele24_eta2p1_WPTight_Gsf_PNetTauhPFJet30_Loose_eta2p3_CrossL1: passed = 4916, efficiency = (3.34 ± 0.039)×10^-1
+Trigger HLT_PFMETNoMu120_PFMHTNoMu120_IDTight: passed = 6880, efficiency = (4.67 ± 0.041)×10^-1
+Trigger HLT_PFMETNoMu120_PFMHTNoMu120_IDTight_PFHT60: passed = 6875, efficiency = (4.67 ± 0.041)×10^-1
+Trigger HLT_PFMETNoMu130_PFMHTNoMu130_IDTight: passed = 6408, efficiency = (4.35 ± 0.041)×10^-1
+Trigger HLT_PFMETNoMu140_PFMHTNoMu140_IDTight: passed = 5929, efficiency = (4.03 ± 0.04)×10^-1
+Trigger HLT_PFMETNoMu120_PFMHTNoMu120_IDTight_FilterHF: passed = 6880, efficiency = (4.67 ± 0.041)×10^-1
+Trigger HLT_PFMETNoMu130_PFMHTNoMu130_IDTight_FilterHF: passed = 6408, efficiency = (4.35 ± 0.041)×10^-1
+Trigger HLT_PFMETNoMu140_PFMHTNoMu140_IDTight_FilterHF: passed = 5929, efficiency = (4.03 ± 0.04)×10^-1
+Trigger HLT_Ele50_CaloIdVT_GsfTrkIdT_AK8PFJet220_SoftDropMass40_PNetBB0p06: passed = 4172, efficiency = (2.83 ± 0.037)×10^-1
+Trigger HLT_Ele50_CaloIdVT_GsfTrkIdT_AK8PFJet230_SoftDropMass40_PNetBB0p06: passed = 4140, efficiency = (2.81 ± 0.037)×10^-1
+Trigger HLT_Ele50_CaloIdVT_GsfTrkIdT_AK8PFJet230_SoftDropMass40_PNetBB0p10: passed = 3875, efficiency = (2.63 ± 0.036)×10^-1
+Trigger HLT_IsoMu50_AK8PFJet220_SoftDropMass40_PNetBB0p06: passed = 31, efficiency = (2.1 ± 0.38)×10^-3
+Trigger HLT_IsoMu50_AK8PFJet230_SoftDropMass40_PNetBB0p06: passed = 31, efficiency = (2.1 ± 0.38)×10^-3
+Trigger HLT_IsoMu50_AK8PFJet230_SoftDropMass40_PNetBB0p10: passed = 30, efficiency = (2.04 ± 0.37)×10^-3
+Trigger HLT_AK8PFJet220_SoftDropMass40_PNetBB0p06_DoubleAK4PFJet60_30_PNet2BTagMean0p50: passed = 7388, efficiency = (5.02 ± 0.041)×10^-1
+Trigger HLT_AK8PFJet220_SoftDropMass40_PNetBB0p06_DoubleAK4PFJet60_30_PNet2BTagMean0p53: passed = 6922, efficiency = (4.7 ± 0.041)×10^-1
+Trigger HLT_AK8PFJet220_SoftDropMass40_PNetBB0p06_DoubleAK4PFJet60_30_PNet2BTagMean0p55: passed = 6625, efficiency = (4.5 ± 0.041)×10^-1
+Trigger HLT_AK8PFJet220_SoftDropMass40_PNetBB0p06_DoubleAK4PFJet60_30_PNet2BTagMean0p60: passed = 5978, efficiency = (4.06 ± 0.04)×10^-1
+Trigger HLT_AK8PFJet230_SoftDropMass40_PNetBB0p06: passed = 8496, efficiency = (5.77 ± 0.041)×10^-1
+Trigger HLT_AK8PFJet230_SoftDropMass40_PNetBB0p10: passed = 8000, efficiency = (5.43 ± 0.041)×10^-1
+Trigger HLT_AK8PFJet250_SoftDropMass40_PNetBB0p06: passed = 8397, efficiency = (5.7 ± 0.041)×10^-1
+Trigger HLT_AK8PFJet250_SoftDropMass40_PNetBB0p10: passed = 7908, efficiency = (5.37 ± 0.041)×10^-1
+Trigger HLT_AK8PFJet275_SoftDropMass40_PNetBB0p06: passed = 8200, efficiency = (5.57 ± 0.041)×10^-1
+Trigger HLT_AK8PFJet275_SoftDropMass40_PNetBB0p10: passed = 7744, efficiency = (5.26 ± 0.041)×10^-1
+Trigger HLT_PFHT250_QuadPFJet25_PNet1BTag0p20_PNet1Tauh0p50: passed = 11325, efficiency = (7.69 ± 0.035)×10^-1
+Trigger HLT_PFHT250_QuadPFJet30_PNet1BTag0p20_PNet1Tauh0p50: passed = 10626, efficiency = (7.21 ± 0.037)×10^-1
+Trigger HLT_PFHT280_QuadPFJet30_PNet1BTag0p20_PNet1Tauh0p50: passed = 10614, efficiency = (7.21 ± 0.037)×10^-1
+Total events of interest from all channels (mass 1000): 92,112
+
+ Total execution time: 00:13:20.70 (hh:mm:ss)
