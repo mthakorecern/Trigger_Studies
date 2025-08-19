@@ -107,12 +107,12 @@ def format_scientific(val, err, sigal=3, sig_err=2):
     mant_err = err / 10 ** exponent
     val_str = f"{mantal:.{sigal}g}"
     err_str = f"{mant_err:.{sig_err}g}"
-    return f"({val_str} ± {err_str})×10^{exponent}"
+    return f"({val_str} ± {err_str})×e^{exponent}"
 
 with open(json_file, 'r') as f:
     mass_map = json.load(f)
 
-mass_map = {k: v for k, v in mass_map.items() if int(k) in [2000, 4000]} #[1000]}#,
+mass_map = {k: v for k, v in mass_map.items() if int(k) in [1000, 2000, 4000]} #]}#,
 
 ##  I use this c++ helper function function to calculate the Tau stats vector. From this Vector, I get the 
 ##  Number of general Taus
@@ -328,6 +328,7 @@ int countNonHiggsTaus(const ROOT::VecOps::RVec<int>& pdgId,
 
 
 for mass_point, file_list in mass_map.items():
+    print(f"Processing mass point: {mass_point}")
     print(f"\nDEBUGGING: Checking leptonic and hadronic tau decays...")
     rdf = ROOT.RDataFrame("Events", file_list)
     available_columns = {str(c) for c in rdf.GetColumnNames()}  
@@ -371,7 +372,13 @@ for mass_point, file_list in mass_map.items():
     print(f"OS b-b pairs from Higgs: {n_os_bb_from_higgs:,}")
 
     rdf = rdf.Define("channel", "classify_event_from_tau_decay(GenPart_pdgId, GenPart_statusFlags, GenPart_genPartIdxMother)")
-    channel_names_full = {0: "Tau-Tau", 1: "Tau-Muon", 2: "Tau-Electron", -1: "Fully-Leptonic"}
+    channel_names_full = {0: "Tau-Tau", 1: "Tau-Muon", 2: "Tau-Electron", -1: "Fully-Leptonic"} 
+    for ch_id, ch_name in channel_names_full.items():
+        count = rdf.Filter(f"channel == {ch_id}").Count().GetValue()
+        print(f"{ch_name:15}: {count:,} events")
+
+
+
 
     rdf_fullylep = rdf.Filter("channel == -1") \
         .Define("nNonHiggsTaus", "countNonHiggsTaus(GenPart_pdgId, GenPart_statusFlags, GenPart_genPartIdxMother)") \
@@ -393,46 +400,54 @@ for mass_point, file_list in mass_map.items():
     print("Fully - Leptonic events with Htautau:", rdf_fullylep_tautau.Count().GetValue())
 
 
-### Trigger Efficiency Comparision 
-
-    print("\n")
-    for ch_id, ch_name in channel_names_full.items():
-            count = rdf.Filter(f"channel == {ch_id}").Count().GetValue()
-            print(f"{ch_name:15}: {count:,} events")
-
+### Trigger Efficiency Comparison 
+    # Define display names and colors for channels used below
     channel_names = {0: "Tau-Tau", 1: "Tau-Muon", 2: "Tau-Electron"}
-    group_colors = {"Tau-Tau": "orchid", "Tau-Muon": "seagreen", "Tau-Electron": "dodgerblue"}
+    group_colors  = {"Tau-Tau": "orchid", "Tau-Muon": "seagreen", "Tau-Electron": "dodgerblue"}
 
     results = []
     total_sum = 0
 
-    baseline_trigger = "HLT_PFHT250_QuadPFJet25_PNet1BTag0p20_PNet1Tauh0p50"
-    baseline_col = baseline_trigger
-
+    print("\n")
     for ch_id, ch_name in channel_names.items():
-        print(f"Filtering events for channel: {ch_name} (ID {ch_id})")
+        print(f"\n=== Channel: {ch_name} (ID {ch_id}) ===")
         df_chan = rdf.Filter(f"channel == {ch_id}")
         total_events_in_channel = df_chan.Count().GetValue()
         print(f"Total events: {total_events_in_channel:,}")
         total_sum += total_events_in_channel
 
-        if baseline_col not in available_columns:
-            print(f"Baseline trigger '{baseline_col}' not found in columns. Skipping {ch_name}.")
+        if total_events_in_channel == 0:
+            print(f"No events in {ch_name}. Skipping.")
             continue
 
-        total_baseline = df_chan.Filter(f"{baseline_col} == 1").Count().GetValue()
-        if total_baseline == 0 or total_events_in_channel == 0:
-            print(f"Skipping {ch_name} due to 0 baseline or total events.")
-            continue
-
-        # Stacked absolute counts
-        stacked_data = []
+        # --- Find the highest-efficiency trigger for THIS channel and use it as baseline ---
+        eff_table = []
         for trig in triggers:
             if trig not in available_columns:
                 continue
+            passed = df_chan.Filter(f"{trig} == 1").Count().GetValue()
+            denom = total_events_in_channel
+            eff = passed / denom
+            err = np.sqrt(eff * max(1 - eff, 0.0) / denom)
+            eff_table.append((trig, passed, denom, eff, err))
+
+        if not eff_table:
+            print(f"No listed triggers found in columns for {ch_name}. Skipping.")
+            continue
+
+        # Pick trigger with max efficiency
+        best_trig, best_pass, best_den, best_eff, best_err = max(eff_table, key=lambda x: x[3])
+        print(f"Baseline for {ch_name}: {best_trig}  "
+              f"(eff = {format_scientific(best_eff, best_err)}, {best_pass}/{best_den})")
+
+        baseline_col = best_trig  # baseline set per channel
+
+        # --- Stacked absolute counts vs the per-channel baseline ---
+        stacked_data = []
+        for trig, _, _, _, _ in eff_table:
             total_pass = df_chan.Filter(f"{trig} == 1").Count().GetValue()
-            both_pass = df_chan.Filter(f"{baseline_col} == 1 && {trig} == 1").Count().GetValue()
-            exclusive = total_pass - both_pass
+            both_pass  = df_chan.Filter(f"{baseline_col} == 1 && {trig} == 1").Count().GetValue()
+            exclusive  = total_pass - both_pass
             stacked_data.append((trig, both_pass, exclusive))
 
         if stacked_data:
@@ -447,41 +462,47 @@ for mass_point, file_list in mass_map.items():
             max_height = max([b + e for b, e in zip(both_counts, exclusive_counts)]) if both_counts else 1
             ax.set_ylim(0, 1.2 * max_height)
             ax.set_ylabel("Number of Events")
-            ax.set_title(f"{mass_point} - {ch_name} (Baseline: {baseline_trigger})", fontsize=14)
+            ax.set_title(f"{mass_point} - {ch_name} (Baseline: {baseline_col})", fontsize=14)
             ax.legend()
             ax.grid(True, linestyle="--", alpha=0.6, axis="y")
             plt.tight_layout()
             os.makedirs(f"plots/{mass_point}/gains/", exist_ok=True)
             plt.savefig(f"plots/{mass_point}/gains/trigger_stacked_absolute_{ch_id}.png", dpi=150)
             plt.close()
-                # Final per-trigger printouts
-        for trig in triggers:
-            if trig in available_columns:
-                passed = df_chan.Filter(f"{trig} == 1").Count().GetValue()
-                denom = total_events_in_channel if total_events_in_channel else 1
-                eff = passed / denom
-                err = np.sqrt(eff * max(1 - eff, 0.0) / denom)
-                print(f"Trigger {trig}: passed = {passed}, efficiency = {format_scientific(eff, err)}")
-                results.append({"Trigger": trig, "Channel": ch_name, "Efficiency": eff, "Uncertainty": err})
-            else:
-                print(f"Trigger {trig} not found in columns")
 
+        # --- Final per-trigger printouts and collection into 'results' ---
+        for trig, passed, denom, eff, err in eff_table:
+            print(f"Trigger {trig}: passed = {passed}, efficiency = {format_scientific(eff, err)}")
+            results.append({"Trigger": trig, "Channel": ch_name, "Efficiency": eff, "Uncertainty": err})
+
+    # Print once per mass point (after the per-channel loop)
     print(f"Total events of interest from all channels (mass {mass_point}): {total_sum:,}")
 
-    # Summary plot
+    # --- Summary plot ---
     df_eff = pd.DataFrame(results)
     if not df_eff.empty:
         df_sorted = df_eff.sort_values(by="Efficiency", ascending=False).reset_index(drop=True)
         os.makedirs(f"plots/{mass_point}", exist_ok=True)
+
         fig, ax = plt.subplots(figsize=(18, 10))
         triggers_unique = df_sorted["Trigger"].unique()
         x = np.arange(len(triggers_unique))
         width = 0.25
+
         for i, (channel, group) in enumerate(df_sorted.groupby("Channel")):
             values = group.set_index("Trigger").reindex(triggers_unique)
-            ax.bar(x + i * width, values["Efficiency"], width,
-                   yerr=values["Uncertainty"], capsize=5,
-                   label=channel, color=group_colors[channel])
+            bars = ax.bar(x + i * width, values["Efficiency"], width,
+                          yerr=values["Uncertainty"], capsize=5,
+                          label=channel, color=group_colors[channel])
+
+            # # Add text labels with scientific formatting above each bar
+            # for bar, (eff, err) in zip(bars, zip(values["Efficiency"], values["Uncertainty"])):
+            #     if pd.notna(eff):
+            #         height = bar.get_height()
+            #         ax.text(bar.get_x() + bar.get_width()/2., height + 0.01,
+            #                 format_scientific(eff, err),
+            #                 ha='center', va='bottom', fontsize=7, rotation=90)
+
         ax.set_xticks(x + width)
         ax.set_xticklabels(triggers_unique, rotation=90, fontsize=10)
         ax.set_xlim(-0.5, len(x) - 0.5)
@@ -491,6 +512,7 @@ for mass_point, file_list in mass_map.items():
         ax.grid(True, axis='y', linestyle='--', alpha=0.5)
         ax.legend(title="Channel", fontsize=12)
         mplhep.cms.label("", data=False, com=13.6, year=2022, ax=ax, fontsize=14)
+
         plt.tight_layout()
         plt.savefig(f"plots/{mass_point}/trigger_eff_channels.png", dpi=150)
         plt.close()
